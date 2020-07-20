@@ -22,7 +22,7 @@ The news feed will be a stream of posts compiled from the user’s profile and t
 Likes allow users to “thumbs-up” other users’ posts and comments in a system similar to other social media platforms. These likes will be polymorphically associated with both “posts” and “comments.” 
 
   ### 5. Messaging (Bonus)
-Users can communicate with other users by opening a chat window with them on their profiles. The chat window will allow users to engage in direct messaging. 
+Users can communicate with other users by clicking a chat button on their friends' profiles. A chat window will appear and allow users to engage in direct messaging. 
 
   ### 6. Search (Bonus)
-A working search bar that allows the user to input friends’ names and return a list of results which match their query. Time permitting, the search bar will include a dropdown menu of predictive results.
+Users will be able to search for others' accounts using a search bar. The user will input someone's name, and the search will return the result(s) which match their query. Time permitting, the search bar will include a dropdown menu of predictive results.
