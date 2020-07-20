@@ -1,4 +1,3 @@
-# MVP List
 
 **Project: Facebook Clone**
 
