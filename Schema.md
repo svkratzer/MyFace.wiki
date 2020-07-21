@@ -57,7 +57,10 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`author_id` refers to the `users` table
+`author_id` refers to the `users` table   
+`post_id` refers to the `posts` table  
+`parent_comment_id` refers to the `comments` table
+
 
 ***
 
