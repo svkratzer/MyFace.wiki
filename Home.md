@@ -1,6 +1,6 @@
-Welcome to the spacebook wiki!
+Welcome to the MyFace wiki!
 
-# Spacebook Design Documents
+# MyFace Design Documents
 * [MVP List](https://github.com/svkratzer/spacebook/wiki/MVP-List)
 * Schema
 * Sample State
