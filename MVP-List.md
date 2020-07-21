@@ -2,7 +2,7 @@
 **Project: Facebook Clone**
 
 ## Summary
-MyFace is a social media site inspired heavily by the marginally more popular site, Facebook.  The site has a variety of features, chief of which include the user’s profile and “wall,” a system of associating different user-profiles called “friends,” posting, and a news feed. 
+MyFace is a social media site inspired heavily by the marginally more popular Facebook.  The site has a variety of features, chief of which include the user’s profile and “wall,” a system of associating different user-profiles called “friends,” posting, and a news feed. 
 
 ## Key Feature Set
 
