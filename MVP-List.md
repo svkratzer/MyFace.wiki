@@ -28,4 +28,5 @@ Users can communicate with other users by clicking a chat button on their friend
 Users are able to search for others' accounts using a search bar. The user can input someone's name, and the search will return the result(s) which match their query. Time permitting, the search bar will include a dropdown menu of predictive results.
 
 ### 7. Production ready README
+An exquisite README filled with many good words and perhaps some memes.
 ### 8. Hosting on Heroku
