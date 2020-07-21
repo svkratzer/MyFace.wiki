@@ -61,7 +61,7 @@
 
 ***
 
-## `reactions`
+## `reacts`
 
 |Column Name|Data Type|Details|
 | :------------- | :---------- | :----------- |
