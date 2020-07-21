@@ -2,7 +2,7 @@ Welcome to the MyFace wiki!
 
 # MyFace Design Documents
 * [MVP List](https://github.com/svkratzer/spacebook/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/svkratzer/MyFace/wiki/Schema)
 * Sample State
 * Frontend Routes & Components
 * Backend Routes
