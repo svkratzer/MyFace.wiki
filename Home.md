@@ -5,4 +5,4 @@ Welcome to the MyFace wiki!
 * [Schema](https://github.com/svkratzer/MyFace/wiki/Schema)
 * [Sample State](https://github.com/svkratzer/MyFace/wiki/Sample-State)
 * Frontend Routes & Components
-* Backend Routes
+* [Backend Routes](https://github.com/svkratzer/MyFace/wiki/Backend-Routes)
