@@ -29,9 +29,4 @@
 * `UPDATE/api/comments` - Updates a comment with some new `body` (i.e. for editing the textual content of a comment)
 * `DELETE/api/comments` - Deletes a comment (i.e. for removing some comment that the current user has authored)
 
-### reacts
-* `POST /api/reacts` - Creates a new react (i.e. for reacting to a post or comment)
-* `UPDATE /api/reacts` - Updates a react's `emoji_type` (i.e. for changing the emoji displayed)
-* `DELETE /api/reacts` - Deletes a react (i.e. for "un-reacting" to a post or comment)
 
-**QUESTION FOR KAFELE WHEN YOU SEE THIS:** I'm not sure I'll need it, but how would one go about creating a nested route for a resource with polymorphic associations? Would it be like `GET /api/:reactable_type/:reactable_id/reacts`?
