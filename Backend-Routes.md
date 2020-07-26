@@ -1,3 +1,6 @@
+## HTML
+* `GET /` - Renders `root.html.erb` through StaticPagesController#root
+
 ## API Endpoints
 
 ### users
