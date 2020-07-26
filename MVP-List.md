@@ -6,27 +6,30 @@ MyFace is a social media site inspired heavily by the marginally more popular Fa
 
 ## Key Feature Set
 
-  ### 0. Profiles
-Users are able to create accounts and maintain a “profile” with a profile picture, cover photo, and wall. The wall, or “timeline,” is a profile-specific news feed that tracks posts made by both the owner of the profile and other users who’ve posted directly to their wall.   
+### 1. Hosting on Heroku
 
-  ### 1. Friends
-Users are able to add other users as “friends.” Friends represent associated profiles that unlock certain inter-profile features like posting on other profile’s walls and seeing others’ posts appear in one’s news feed. 
+### 2. User Authentication
+* Users can sign up (`UsersController#create`), log in (`SessionsController#create`) and logout (`SessionsController#destroy`).
+* Users are not able to access other features until signed in.
+* Users are able to use a "demo login" to tour the site.
 
-  ### 2. Posts & Comments
-Posts are textual or photographic content published by a particular user to their wall. Additionally, users are able to make posts by publishing them on their friends’ walls. Users have the option to comment on posts by leaving short messages associated with the post in question. 
+### 3. Profiles
+* Users are able to view their profile (`UsersController#show`) to see certain details about their account. 
+* Users are able to view their wall (i.e. a profile-specific news feed that tracks posts related to the user specifically).
 
-  ### 3. News Feed
-The news feed is a stream of posts compiled from the user’s profile and the profiles of their friends. It appears upon clicking the “home” button.
+### 4. Friends
+* Users are able to add other users as “friends” (`FriendsController#create`).
+* Users are able to remove certain users as friends (`FriendsController#destroy`). 
+* Friends represent associated profiles that unlock certain inter-profile features like posting on another user's wall.
 
- ### 4. Reactions (Bonus)
-Reactions allow users to “react” other users’ posts and comments with one of several emojis.
+### 5. Posts & Comments
+* Users can post textual or photographic content to their, or another user's, wall (PostsController#create). 
+* Users are able to edit (`PostsController#update`) and delete (`PostsController#destroy`) their own posts. 
+* Users have the option to comment on posts by leaving short messages associated with the post in question (CommentsController#create). 
 
-  ### 5. Messaging (Bonus)
-Users can communicate with other users by clicking a chat button on their friends' profiles. The chat window at the bottom of the screen allows users to engage in direct messaging. 
-
-  ### 6. Search (Bonus)
-Users are able to search for others' accounts using a search bar. The user can input someone's name, and the search will return the result(s) which match their query. Time permitting, the search bar will include a dropdown menu of predictive results.
+### 6. News Feed
+* Users can view a collection of posts on their news feed (PostsController#index).
+* The news feed will consist of posts sampled from the user's friend-network.
 
 ### 7. Production ready README
-An exquisite README filled with many good words and perhaps some memes.
-### 8. Hosting on Heroku
+* An exquisite README filled with many good words and perhaps some memes.
