@@ -25,10 +25,10 @@ MyFace is a social media site inspired heavily by the marginally more popular Fa
 ### 5. Posts & Comments
 * Users can post textual or photographic content to their, or another user's, wall (PostsController#create). 
 * Users are able to edit (`PostsController#update`) and delete (`PostsController#destroy`) their own posts. 
-* Users have the option to comment on posts by leaving short messages associated with the post in question (CommentsController#create). 
+* Users have the option to comment on posts by leaving short messages associated with the post in question (`CommentsController#create`). 
 
 ### 6. News Feed
-* Users can view a collection of posts on their news feed (PostsController#index).
+* Users can view a collection of posts on their news feed (`PostsController#index`).
 * The news feed will consist of posts sampled from the user's friend-network.
 
 ### 7. Production ready README
