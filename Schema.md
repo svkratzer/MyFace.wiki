@@ -52,8 +52,8 @@
 | `id` | integer | primary key |
 | `body` | string | not null |
 | `author_id` | integer | not null, indexed |
-| `post_id` | integer | not null, indexed |
-| `parent_comment_id` | integer | not null, indexed |
+| `post_id` | integer | indexed |
+| `parent_comment_id` | integer | indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -63,18 +63,3 @@
 
 
 ***
-
-## `reacts`
-
-|Column Name|Data Type|Details|
-| :------------- | :---------- | :----------- |
-| `id` | integer | primary key |
-| `emoji_type` | string | not null |
-| `reactor_id` | integer | not null, indexed |
-| `reactable_type` | string | not null, indexed |
-| `reactable_id` | integer | not null, indexed |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-`reactor_id` refers to the `users` table   
-index on `[reactable_type, reactable_id]`
