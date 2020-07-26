@@ -7,14 +7,12 @@
 ## Frontend Routes
 * `/`
   * `Splash`
-* `/signup`
-  * `SignupForm`
-* `/login`
-  * `SessionForm`
+    * `SignupForm`
+    * `SessionForm`
 * `/home`
     * `Profile`
     * `NewsFeed`
-* `/profile/:user_id`
+* `/profile/:userId`
   * `Profile`
   * `Wall`
 
