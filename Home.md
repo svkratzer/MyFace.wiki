@@ -1,4 +1,6 @@
-Welcome to the MyFace wiki! Click [https://www.youtube.com/watch?v=dQw4w9WgXcQ](here)to check out the MyFace live page.
+Welcome to the MyFace wiki!  
+
+Click [here](https://www.youtube.com/watch?v=dQw4w9WgXcQ) to check out the MyFace live page.
 
 # MyFace Design Documents
 * [Backend Routes](https://github.com/svkratzer/MyFace/wiki/Backend-Routes)
