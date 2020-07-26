@@ -1,10 +1,22 @@
 ```javascript
 {
   entities: {
-    current_user: {
-      id: 3,
-      first_name: "Charlie",
-      last_name: "Kelly"
+    users: {
+      3: {
+        id: 3,
+        firstName: "Charlie",
+        lastName: "Kelly"
+      },
+      1: {
+        id: 1,
+        first_name: "Frank",
+        last_name: "Reynolds"
+      },
+      2: {
+        id: 2,
+        first_name: "Taddy",
+        last_name: "Mason"
+      }
     },
     posts: {
       1: {
@@ -24,41 +36,21 @@
       1: {
         id: 1,
         body: "OOOOOOHWEEEEEEEEEE",
-        author_id: 2,
-        post_id: 1,
-        parent_comment_id: null 
-      }
-    },
-    reacts: {
-      1: {
-        id: 1,
-        emoji_type: "Wow",
-        reactor_id: 3,
-        reactable_type: "Comment",
-        reactable_id: 1
+        authorId: 2,
+        postId: 1,
+        parentCommentId: null 
       }
     },
     friends: [
-      1: {
-        id: 1,
-        first_name: "Frank",
-        last_name: "Reynolds"
-      },
-      2: {
-        id: 2,
-        first_name: "Taddy",
-        last_name: "Mason"
-      }
+      1,
+      2
     ]
   },
-  ui: {
-    sample: "state"
-  },
   errors: {
-    sample: "state"
+    session: []
   },
   session: {
-    sample: "state"
+    currentUserId: 3
   }
 }
 ```
